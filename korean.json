@@ -28,9 +28,7 @@
           ],
           "to_if_alone": [
             {
-              "select_input_source": {
-                "input_source_id": "^com\\.apple\\.inputmethod\\.Korean\\.2SetKorean$"
-              }
+              "shell_command": "/opt/homebrew/bin/macism com.apple.inputmethod.Korean.2SetKorean"
             }
           ]
         }
